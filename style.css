@@ -1,0 +1,21 @@
+h1, h2, h3, h4, h5, h6, p {
+    color: #131114;
+    font-weight: 600;
+}
+
+
+a.button {
+    padding: 5px 6px;
+    border: 1px outset buttonborder;
+    border-radius: 1px;
+    color: #DAD8DF;
+    background-color: #131114;
+    text-decoration: none;
+}
+
+div{
+    margin-top: 20px;
+    max-width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
